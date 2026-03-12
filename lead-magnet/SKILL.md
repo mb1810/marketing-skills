@@ -1,5 +1,6 @@
 ---
 name: lead-magnet
+version: 1.0.0
 description: >
   Create lead magnets and gated content to capture email subscribers and leads.
   Use when asked to design checklists, templates, calculators, mini-courses,
